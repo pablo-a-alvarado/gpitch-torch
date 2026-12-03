@@ -54,6 +54,15 @@ model.fit(maxiter=1000, lr=0.005, minibatch_size=100)
 mean_act, var_act, mean_com, var_com, source = model.predict(x)
 ```
 
+## Tutorial
+
+[`tutorials/01_introduction.ipynb`](tutorials/01_introduction.ipynb) is a short introduction that runs on a CPU in under a minute: the note kernel and its parameters, learning the partials of a note from a recording, pitch detection with `Pdgp`, and source separation with `SGPRSS`.
+
+```bash
+pip install jupyter
+jupyter notebook tutorials/01_introduction.ipynb
+```
+
 ## Demos
 
 ```bash
