@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpitch-torch"
+version = "0.1.0"
+description = "Gaussian processes for pitch detection and source separation in music, with PyTorch and GPyTorch"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Pablo A. Alvarado"}]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+    "torch>=2.0",
+    "gpytorch>=1.11",
+    "soundfile",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["gpitch_torch"]
